@@ -69,7 +69,6 @@ export default function Portfolio() {
             <span>
             Say hello: <a href={"mailto:" + ME.email}>{ME.email}</a>
             </span>
-            <a href={ME.github}>GitHub</a>
         </footer>
         </div>
     );
