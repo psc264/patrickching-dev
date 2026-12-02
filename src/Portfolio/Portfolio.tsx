@@ -10,6 +10,7 @@ import Skills from "./components/Skills";
 import CommitRoulette from "./components/CommitRoulette";
 import TransformDemo from "./components/TransformDemo";
 import TclDemo from "./components/TclDemo";
+import Projects from "./components/Projects";
 
 export default function Portfolio() {
     const [dark, setDark] = useState(false);
@@ -59,6 +60,7 @@ export default function Portfolio() {
                 databases, files, and REST APIs. This simple demo shows how
                 structured data can be transformed into an HL7 message.
             </p>
+            <Projects />
             <TransformDemo />
             <TclDemo />
             <Skills />
@@ -67,7 +69,15 @@ export default function Portfolio() {
 
         <footer className="wrap foot">
             <span>
-            Say hello: <a href={"mailto:" + ME.email}>{ME.email}</a>
+                Say hello: <a href={"mailto:" + ME.email}>{ME.email}</a>
+                {" • "}
+                <a
+                    href={ME.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                GitHub
+                </a>
             </span>
         </footer>
         </div>

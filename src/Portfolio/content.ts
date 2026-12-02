@@ -13,8 +13,8 @@ export const ME = {
     github: "https://github.com/psc264",
     skills: {
         Languages: ["C#", "Java", "JavaScript", "TypeScript", "Python", "SQL", "VB6 and VBA (legacy)"],
-        Frameworks: ["React", "Vue.js", ".NET", "Node.js", "Express.js", "Spring Boot"],
-        Databases: ["SQL Server", "PostgreSQL", "MySQL"],
+        Frameworks: ["React", "Vue.js", ".NET", "Node.js", "Express.js", "Spring Boot", "Flask"],
+        Databases: ["SQL Server", "PostgreSQL", "MySQL", "SQLite"],
         Integration: ["HL7", "FHIR", "REST APIs", "Windows services"],
         Tooling: ["Azure DevOps", "Git"],
     } as Record<string, string[]>,
@@ -45,22 +45,16 @@ export const ME = {
     ] as Stage[],
     projects: [
         {
-        title: "Custom HistoTrac modules",
-        desc: "Purpose-built modules for transplant labs that needed new features before the next release.",
-        tags: ["C#", "Desktop"],
-        link: "#",
-        },
+            title: "Instrument Capture Demo",
+            desc: "End-to-end instrument data acquisition workflow demonstrating TCP/IP communication, result parsing, SQLite persistence, synchronization queues, audit logging, and a real-time Flask dashboard.",
+            tags: ["Python", "Flask", "SQLite", "Integration"],
+            link: "https://github.com/psc264/instrument-capture-demo",
+            },
         {
-        title: "Lab system integrations",
-        desc: "Interfaces between HistoTrac and third-party databases, files and messaging systems, including HL7 and FHIR.",
-        tags: ["Integration"],
-        link: "#",
-        },
-        {
-        title: "Capstone project",
-        desc: "Final project for my B.S. in Software Engineering (May 2027).",
-        tags: ["Capstone"],
-        link: "#",
+            title: "patrickching.dev",
+            desc: "Personal portfolio and blog built with React and TypeScript. Features responsive design, project showcases, and a clean, developer-focused user experience.",
+            tags: ["React", "TypeScript", "Frontend"],
+            link: "https://github.com/psc264/patrickching-dev",
         },
     ] as Project[],
 };
