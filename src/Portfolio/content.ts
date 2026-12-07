@@ -20,39 +20,33 @@ export const ME = {
     } as Record<string, string[]>,
     background: [
         {
-            when: "Early Years: \n1997-2004",
+            when: "Foundational: \n1997-2004",
             title: "Military service and scientific foundation.",
-            detail: "Served as a SERE Specialist in the U.S. Air Force while developing the discipline, leadership, and planning skills that would shape my career. Later earned a B.S. in Microbiology at Arizona State University, providing the scientific foundation for my future work in transplant medicine and healthcare software.",
+            detail: "Served as a SERE Specialist in the U.S. Air Force while developing the discipline, leadership, and planning skills that would shape my career. Later earned a B.S. in Microbiology at Arizona State University, providing the scientific foundation for my future work in transplant medicine and problem-solving.",
         },
         {
-        when: "Lab years: \n2005-2021",
-        title: "Transplant Laboratory Specialist",
+        when: "Growth & Leadership: \n2005-2021",
+        title: "Clinical experience, service orientation, and transformation.",
         detail:
-            "Fifteen(+) years in high-complexity testing clinical labs. Along the way I taught myself programming, data science, and API work to automate and engineer solutions to the rapidly developing lab technologies and issues affecting critical decision making for patient care.",
+            "Served the transplant community in high-complexity testing clinical labs. Created and led medical outreach programs serving Central America. Learned engineering principles, data processing, and software development skillsto solve evolving clinical problems and needs. Formalized engineering skills at the ASU Fulton School of Engineering.",
         },
         {
-        when: "Engineering years: \n2021-2026",
-        title: "Healthcare Software Engineer and more scientific learning.",
+        when: "Integration & Impact: \n2021-present",
+        title: "Making the most of my skills.",
         detail:
-            "Transitioned from the clinical lab bench to a software company to engineer custom modules for transplant software. I continued to develop problem solving skills and decided to formalize my engineering training by returning to Arizona State University's Fulton School of Engineering."
-        },
-        {
-            when: "... and still going...",
-            title: "The Next Chapter",
-            detail:
-                "Finishing the final capstone project and an embedded software class to finish a Software Engineering degree at Arizona State University (May 2027) while continuing to build software, develop machine learning projects, and look for the next interesting problem to solve."
+            "Continually learning and applying my experiences to solve complex problems, bridge disciplines, and create impactful solutions beyond any single domain.",
         },
     ] as Stage[],
     projects: [
         {
-            title: "Instrument Capture Demo",
+            title: "Instrument Data Capture Prototype",
             desc: "End-to-end instrument data acquisition workflow demonstrating TCP/IP communication, result parsing, SQLite persistence, synchronization queues, audit logging, and a real-time Flask dashboard.",
             tags: ["Python", "Flask", "SQLite", "Integration"],
             link: "https://github.com/psc264/instrument-capture-demo",
             },
         {
-            title: "patrickching.dev",
-            desc: "Personal portfolio and blog built with React and TypeScript. Features responsive design, project showcases, and a clean, developer-focused user experience.",
+            title: "React Frontend",
+            desc: "Personal portfolio built with React and TypeScript as a demo. Features responsive design, project showcases, and a clean, developer-focused user experience.",
             tags: ["React", "TypeScript", "Frontend"],
             link: "https://github.com/psc264/patrickching-dev",
         },
