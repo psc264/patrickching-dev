@@ -56,11 +56,6 @@ export default function Portfolio() {
             </section>
             <Background />
             <Projects />
-            <p className="lead">
-                During my career I've built integrations using HL7, FHIR,
-                databases, files, and REST APIs. This simple demo shows how
-                structured data can be transformed into an HL7 message.
-            </p>
             <TransformDemo />
             <TclDemo />
             <Skills />

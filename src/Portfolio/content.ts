@@ -21,20 +21,20 @@ export const ME = {
     background: [
         {
             when: "Foundational: \n1997-2004",
-            title: "Military service and scientific foundation.",
-            detail: "Served as a SERE Specialist in the U.S. Air Force while developing the discipline, leadership, and planning skills that would shape my career. Later earned a B.S. in Microbiology at Arizona State University, providing the scientific foundation for my future work in transplant medicine and problem-solving.",
+            title: "Service and scientific foundation.",
+            detail: "Served as a SERE Specialist in the U.S. Air Force while developing the discipline, leadership, and planning skills that would shape my career. Earned a B.S. in Microbiology at Arizona State University (ASU), providing the scientific foundation for my future work in transplant medicine and problem-solving.",
         },
         {
         when: "Growth & Leadership: \n2005-2021",
         title: "Clinical experience, service orientation, and transformation.",
         detail:
-            "Served the transplant community in high-complexity testing clinical labs. Created and led medical outreach programs serving Central America. Learned engineering principles, data processing, and software development skillsto solve evolving clinical problems and needs. Formalized engineering skills at the ASU Fulton School of Engineering.",
+            "Served the transplant community in high-complexity clinical labs for Mayo Clinic, Northwestern University Feinberg School of Medicine, and others. Created and led medical outreach programs serving Central America. Learned engineering principles, data processing, and software development skills to solve evolving clinical needs. Formalized engineering training at the ASU Fulton School of Engineering.",
         },
         {
         when: "Integration & Impact: \n2021-present",
         title: "Making the most of my skills.",
         detail:
-            "Continually learning and applying my experiences to solve complex problems, bridge disciplines, and create impactful solutions beyond any single domain.",
+            "Continually learning and applying my experiences to solve complex software and hardwareproblems, bridge disciplines, and create impactful solutions beyond any single domain.",
         },
     ] as Stage[],
     projects: [
