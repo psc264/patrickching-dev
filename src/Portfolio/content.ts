@@ -34,7 +34,7 @@ export const ME = {
         when: "Integration & Impact: \n2021-present",
         title: "Making the most of my skills.",
         detail:
-            "Continually learning and applying my experiences to solve complex software and hardwareproblems, bridge disciplines, and create impactful solutions beyond any single domain.",
+            "Transplant vendor EHR implementation, configuration, custom solutions, data migration and ETL management. Continually learning and applying my experiences to solve complex software and hardware problems, bridge disciplines, and create impactful solutions beyond any single domain.",
         },
     ] as Stage[],
     projects: [
